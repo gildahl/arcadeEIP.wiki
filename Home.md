@@ -1,6 +1,6 @@
 Welcome to the arcadeEIP wiki!
 
-[Test]
+[Test](https://github.com/gildahl/arcadeEIP/wiki/Test)
 
 
 
