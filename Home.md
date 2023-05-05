@@ -1,6 +1,6 @@
 Welcome to the arcadeEIP wiki!
 
-[Test](https://github.com/gildahl/arcadeEIP/wiki/Test)
+[Command Line Reference Guide](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Command-Line%20Reference%20Guide.pdf)
 
 
 
