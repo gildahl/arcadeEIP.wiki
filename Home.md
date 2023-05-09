@@ -1,4 +1,4 @@
-### Main User Documentation Files
+### arcadeEIP Main User Documentation Files
 | Description  | Documentation |
 | :------------- | :------------- |
 | Command Line Reference Guide | [Command Line Reference Guide.pdf](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Command-Line%20Reference%20Guide.pdf) | 
