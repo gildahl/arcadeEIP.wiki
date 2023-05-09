@@ -4,7 +4,7 @@
 * [Configuration Reference Guide](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Configuration%20Reference%20Guide.pdf)
 * [Rules Reference Guide](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Rules%20Reference%20Guide.pdf)
 
-### System Configuration Samples and Notes
+### System Configuration Examples and Notes
 | :System  | :Emulator| :Documentation [(readme.txt)](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/!readme.txt) |
 | :------------- | :------------- | :------------- |
 | **Arcade**: General  | MAME | [MAME (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/MAME%20(MAME).txt) |
