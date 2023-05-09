@@ -1,3 +1,5 @@
+Welcome to the arcadeEIP Wiki
+
 ## Primary Documentation Files
 
 * [Command Line Reference Guide](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Command-Line%20Reference%20Guide.pdf)
