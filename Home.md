@@ -11,7 +11,7 @@
 | :------------- | :------------- |
 | Main Readme.txt file | [Readme.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/readme.txt) |
 | MAME Quick Start Instructions | [Quick Start 1 - MAME.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Quick%20Start%201%20-%20MAME.txt) |
-| MARQUEE Quick Start Instructions | [Quick Start 2 - MARQUEE.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Quick%20Start%202%20-%20MARQUEE.txt |
+| MARQUEE Quick Start Instructions | [Quick Start 2 - MARQUEE.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Quick%20Start%202%20-%20MARQUEE.txt) |
 | Sound Driver Installation Instructions | [Sound.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/sound.txt) |
 | The arcadeEIP License | [license.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/license.txt) |
 | Latest Updates File | [update.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/update.txt) |
