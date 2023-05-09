@@ -5,9 +5,9 @@
 * [Rules Reference Guide](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Rules%20Reference%20Guide.pdf)
 
 ### System Configuration Samples
-| First Header  | Second Header |
+| System  | Documentation |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
+| MAME  | Content Cell  |
 | Content Cell  | Content Cell  |
 
 
