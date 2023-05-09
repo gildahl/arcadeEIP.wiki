@@ -31,3 +31,8 @@
 | **Sega Genesis** | MAME | [Sega Genesis (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Sega%20Genesis%20(MAME).txt) |
 | **Vectrex** | MAME | [Vectrex (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Vectrex%20(MAME).txt) |
 | **Pinball** | Visual Pinball | [Visual Pinball.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Visual%20Pinball.txt) |
+
+### Application Configuration Examples and Notes
+| Application | Function | Documentation |
+| :------------- | :------------- | :------------- |
+| **DAEMON Tools*  | CD Mount/Unmount | [DAEMON Tools (cdmount & unmount).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BApplication%5D%20examples/DAEMON%20Tools%20(cdmount%20%26%20unmount).txt) |
