@@ -6,7 +6,6 @@
 | Rules Reference Guide | [Rules Reference Guide.pdf](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Rules%20Reference%20Guide.pdf) |
 
 ### Readme.txt, Quick Start, & General Documentation
-### Primary User Documentation Files
 | Description  | Documentation |
 | :------------- | :------------- |
 | Main Readme.txt file | [Readme.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/readme.txt) |
