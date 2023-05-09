@@ -10,6 +10,7 @@
 | **Arcade**: General  | MAME | [MAME (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/MAME%20(MAME).txt) |
 | **Arcade**: Laserdisc | Daphne | [Daphne.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Daphne.txt) |
 | **Arcade**: Sega NAOMI | Demul | [Naomi (Demul).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Naomi%20(Demul).txt) |
+| **Arcade**: Sega System 3 | Supermodel | [Sega Model 3 (Supermodel).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Sega%20Model%203%20(Supermodel).txt) |
 | **Atari 2600**  | Stella | [Atari 2600 (Stella).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Atari%202600%20(Stella).txt) |
 | **Atari 800** | Altirra | [Atari 800 (Altirra)](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Atari%20800%20(Altirra).txt) |
 | **Colecovision** | MAME | [Colecovision (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Colecovision%20(MAME).txt) |
@@ -17,3 +18,4 @@
 | **MS-DOS** | DOSBox | [DOSBox.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/DOSBox.txt) |
 | **Nintendo Gamecube** | Dolphin | [Gamecube (Dolphin).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Gamecube%20(Dolphin).txt) |
 | **Magnavox Odyssey 2** | MAME | [Odyssey 2 (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Odyssey2%20(MAME).txt) |
+| **Sega Genesis** | MAME | [Sega Genesis (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Sega%20Genesis%20(MAME).txt) |
