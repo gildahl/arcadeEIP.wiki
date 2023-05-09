@@ -10,3 +10,5 @@
 | Arcade  | MAME | [MAME (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/MAME%20(MAME).txt) |
 | Atari 2600  | Stella | [Atari 2600 (Stella).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Atari%202600%20(Stella).txt) |
 | Atari 800 | Altirra | [Atari 800 (Altirra)](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Atari%20800%20(Altirra).txt) |
+| Colecovision | MAME | [Colecovision (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Colecovision%20(MAME).txt) |
+| Commodore 64 | WinVICE SDL | [Commodore 64 (WinVICE SDL](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Commodore%2064%20(WinVICE%20SDL).txt) |
