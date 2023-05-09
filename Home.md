@@ -10,7 +10,7 @@
 | Description  | Documentation |
 | :------------- | :------------- |
 | Main Readme.txt file | [Readme.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/readme.txt) |
-| MAME Quick Start Instructions | [Quick Start 1 - MAME.txt(https://github.com/gildahl/arcadeEIP/blob/main/distribution/Quick%20Start%201%20-%20MAME.txt) |
+| MAME Quick Start Instructions | [Quick Start 1 - MAME.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Quick%20Start%201%20-%20MAME.txt) |
 
 ### Front-End Integration Notes
 | Front End  | Documentation |
