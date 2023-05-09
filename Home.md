@@ -5,7 +5,7 @@
 * [Rules Reference Guide](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Rules%20Reference%20Guide.pdf)
 
 ### System Configuration Notes and Sample Sections
-| System  | Documentation |
+| System  | Documentation [readme.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/!readme.txt |
 | ------------- | ------------- |
 | MAME  | [MAME (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/MAME%20(MAME).txt)  |
 | Atari 2600  | [Atari 2600 (Stella).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Atari%202600%20(Stella).txt)  |
