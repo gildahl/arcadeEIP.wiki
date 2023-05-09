@@ -1,4 +1,4 @@
-Welcome to the arcadeEIP Wiki.  See [Readme.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/readme.txt) for an overview.
+Welcome to the arcadeEIP Wiki.  See [readme.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/readme.txt) for an overview.
 
 ### Main User Documentation Files
 | Description  | Documentation |
@@ -10,7 +10,7 @@ Welcome to the arcadeEIP Wiki.  See [Readme.txt](https://github.com/gildahl/arca
 ### Readme.txt, Quick Start, & Miscellaneous Documentation
 | Description  | Documentation |
 | :------------- | :------------- |
-| Main Readme.txt file | [Readme.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/readme.txt) |
+| Main Readme.txt file | [readme.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/readme.txt) |
 | MAME Quick Start Instructions | [Quick Start 1 - MAME.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Quick%20Start%201%20-%20MAME.txt) |
 | MARQUEE Quick Start Instructions | [Quick Start 2 - MARQUEE.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Quick%20Start%202%20-%20MARQUEE.txt) |
 | Sound Driver Installation Instructions | [sound.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/sound.txt) |
