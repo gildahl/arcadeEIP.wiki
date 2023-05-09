@@ -35,4 +35,7 @@
 ### Application Configuration Examples and Notes
 | Application | Function | Documentation |
 | :------------- | :------------- | :------------- |
-| **DAEMON Tools*  | CD Mount/Unmount | [DAEMON Tools (cdmount & unmount).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BApplication%5D%20examples/DAEMON%20Tools%20(cdmount%20%26%20unmount).txt) |
+| **DAEMON Tools**  | CD Mount/Unmount | [DAEMON Tools (cdmount & unmount).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BApplication%5D%20examples/DAEMON%20Tools%20(cdmount%20%26%20unmount).txt) |
+| **JoyToKey** | Joystick to Keypress Utility | [JoytoKey.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BApplication%5D%20examples/JoytoKey.txt) |
+| **Ultramap** | Config Utility for Ultimarc Joysticks | [Ultramap (Ultimarc).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BApplication%5D%20examples/Ultramap%20(Ultimarc).txt) |
+| **WinIPAC** | Config Utility for Ultimarc Button Controller | [WinIPAC (Ultimarc).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BApplication%5D%20examples/WinIPAC%20(Ultimarc).txt) |
