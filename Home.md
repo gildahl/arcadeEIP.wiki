@@ -14,3 +14,5 @@
 | Commodore 64 | WinVICE SDL | [Commodore 64 (WinVICE SDL).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Commodore%2064%20(WinVICE%20SDL).txt) |
 | MS-DOS | DOSBox | [DOSBox.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/DOSBox.txt) |
 | Arcade (Laserdisc) | Daphne | [Daphne.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Daphne.txt) |
+| Nintendo Gamecube | Dolphin | [Gamecube (Dolphin).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Gamecube%20(Dolphin).txt) |
+| Sega System 3 (Naomi) | Demul | [Naomi (Demul).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Naomi%20(Demul).txt) |
