@@ -4,6 +4,14 @@
 * [Configuration Reference Guide](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Configuration%20Reference%20Guide.pdf)
 * [Rules Reference Guide](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Rules%20Reference%20Guide.pdf)
 
+### Front-End Integration Notes
+| Front End  | Documentation |
+| :------------- | :------------- |
+| BigBox | [BigBox.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BFront_End%5D%20examples/BigBox.txt) |
+| GameEx | [GameEx.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BFront_End%5D%20examples/GameEx.txt) |
+| LaunchBox | [LaunchBox.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BFront_End%5D%20examples/LaunchBox.txt) |
+| StreamDeck | [StreamDeck.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BFront_End%5D%20examples/StreamDeck.txt) |
+
 ### System Configuration Examples and Notes
 | System  | Emulator| Documentation [(readme.txt)](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/!readme.txt) |
 | :------------- | :------------- | :------------- |
