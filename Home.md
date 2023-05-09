@@ -7,7 +7,7 @@
 ### System Configuration Samples
 | System  | Documentation |
 | ------------- | ------------- |
-| MAME  | Content Cell  |
+| MAME  | [MAME (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/MAME%20(MAME).txt)  |
 | Content Cell  | Content Cell  |
 
 
