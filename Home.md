@@ -1,9 +1,9 @@
 ### Primary User Documentation Files
 | Description  | Documentation |
 | :------------- | :------------- |
-| Command Line Reference Guide | [Command Line Reference Guide](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Command-Line%20Reference%20Guide.pdf) | 
-| Configuration Reference Guide | [Configuration Reference Guide](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Configuration%20Reference%20Guide.pdf) |
-| Rules Reference Guide | [Rules Reference Guide](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Rules%20Reference%20Guide.pdf) |
+| Command Line Reference Guide | [Command Line Reference Guide.pdf](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Command-Line%20Reference%20Guide.pdf) | 
+| Configuration Reference Guide | [Configuration Reference Guide.pdf](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Configuration%20Reference%20Guide.pdf) |
+| Rules Reference Guide | [Rules Reference Guide.pdf](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Rules%20Reference%20Guide.pdf) |
 
 ### Front-End Integration Notes
 | Front End  | Documentation |
