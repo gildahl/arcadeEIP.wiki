@@ -1,4 +1,4 @@
-Welcome to the arcadeEIP Wiki
+Welcome to the arcadeEIP Wiki. See [Readme.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/readme.txt) for a summary.
 
 ### Main User Documentation Files
 | Description  | Documentation |
