@@ -16,3 +16,4 @@
 | **Commodore 64** | WinVICE SDL | [Commodore 64 (WinVICE SDL).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Commodore%2064%20(WinVICE%20SDL).txt) |
 | **MS-DOS** | DOSBox | [DOSBox.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/DOSBox.txt) |
 | **Nintendo Gamecube** | Dolphin | [Gamecube (Dolphin).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Gamecube%20(Dolphin).txt) |
+| **Magnavox Odyssey 2** | MAME | [Odyssey 2 (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Odyssey2%20(MAME).txt) |
