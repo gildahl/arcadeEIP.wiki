@@ -21,3 +21,5 @@
 | **Nintendo SNES** | ZSNES | [Super Nintendo (ZSNES).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Super%20Nintendo%20(ZSNES).txt) |
 | **Magnavox Odyssey 2** | MAME | [Odyssey 2 (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Odyssey2%20(MAME).txt) |
 | **Sega Genesis** | MAME | [Sega Genesis (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Sega%20Genesis%20(MAME).txt) |
+| **Vectrex** | MAME | [Vectrex (MAME).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Vectrex%20(MAME).txt) |
+| **Pinball** | Visual Pinball | [Visual Pinball.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BSystem%5D%20examples/Visual%20Pinball.txt) |
