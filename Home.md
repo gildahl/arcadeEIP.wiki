@@ -5,6 +5,13 @@
 | Configuration Reference Guide | [Configuration Reference Guide.pdf](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Configuration%20Reference%20Guide.pdf) |
 | Rules Reference Guide | [Rules Reference Guide.pdf](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Rules%20Reference%20Guide.pdf) |
 
+### Readme.txt, Quick Start, & General Documentation
+### Primary User Documentation Files
+| Description  | Documentation |
+| :------------- | :------------- |
+| Main Readme.txt file | [Readme.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/readme.txt) |
+| MAME Quick Start Instructions | [Quick Start 1 - MAME.txt(https://github.com/gildahl/arcadeEIP/blob/main/distribution/Quick%20Start%201%20-%20MAME.txt) |
+
 ### Front-End Integration Notes
 | Front End  | Documentation |
 | :------------- | :------------- |
