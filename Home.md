@@ -53,3 +53,4 @@ Welcome to the arcadeEIP Wiki.  See [readme.txt](https://github.com/gildahl/arca
 | **JoyToKey** | Joystick to Keypress Utility | [JoytoKey.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BApplication%5D%20examples/JoytoKey.txt) |
 | **Ultramap** | Config Utility for Ultimarc Joysticks | [Ultramap (Ultimarc).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BApplication%5D%20examples/Ultramap%20(Ultimarc).txt) |
 | **WinIPAC** | Config Utility for Ultimarc Button Controller | [WinIPAC (Ultimarc).txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BApplication%5D%20examples/WinIPAC%20(Ultimarc).txt) |
+| **LEDBlinky** | Software to configure control panel lighting | [LEDBlinky.txt] (https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/%5BApplication%5D%20examples/LEDBlinky.txt) |
