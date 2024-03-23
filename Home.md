@@ -14,6 +14,7 @@ Welcome to the arcadeEIP Wiki.  See [readme.txt](https://github.com/gildahl/arca
 | Main Readme.txt file | [readme.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/readme.txt) |
 | MAME Quick Start Instructions | [Quick Start 1 - MAME.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Quick%20Start%201%20-%20MAME.txt) |
 | MARQUEE Quick Start Instructions | [Quick Start 2 - MARQUEE.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Quick%20Start%202%20-%20MARQUEE.txt) |
+| Tips | [tips.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/tips.txt) |
 | Sound Driver Installation Instructions | [sound.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/sound.txt) |
 | The arcadeEIP License | [license.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/license.txt) |
 | Latest Updates File | [update.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/update.txt) |
