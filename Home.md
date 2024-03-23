@@ -5,7 +5,7 @@ Welcome to the arcadeEIP Wiki.  See [readme.txt](https://github.com/gildahl/arca
 | :------------- | :------------- |
 | Command Line Reference Guide | [Command Line Reference Guide](https://docs.google.com/document/d/1nXil1lCDtOdjOz41ahsBHn4iDQyYxFvASLklnJdvh5U/edit?usp=sharing) | 
 | Configuration Reference Guide | [Configuration Reference Guide](https://docs.google.com/document/d/1lZmdyrp3ghYUGqzjInXDCzLWVle89KZuhxRJoAcnaDY/edit?usp=sharing) |
-| Rules Reference Guide | [Rules Reference Guide.pdf](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Rules%20Reference%20Guide.pdf) |
+| Rules Reference Guide | [Rules Reference Guide](https://docs.google.com/document/d/1usH6u_og0dDxwoNRqGK2VthXj5pwte2_CY2eQpPQDiE/edit?usp=sharing) |
 | Using Marquee Manager | [Using Marquee Manager.txt](https://github.com/gildahl/arcadeEIP/blob/main/distribution/Docs/Using%20Marquee%20Manager.txt) |
 
 ### Readme.txt, Quick Start, & Miscellaneous Documentation
